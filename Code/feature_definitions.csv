@@ -1,0 +1,28 @@
+Feature_Code,Full_Name,Category,Description,Importance_Rank
+is_incumbent,Current Seat Holder Status,Electoral Dynamics,Binary (0/1): Did this party hold the seat in the previous election? Captures incumbency advantage/disadvantage.,4.0
+turnout_shift,Voter Turnout Change,Electoral Dynamics,Percentage change in total votes cast in the riding from previous election. Higher turnout favors different parties differently.,6.0
+won_last,Previously Won Seat,Electoral Dynamics,Binary (0/1): Did this party win the riding in the previous election? Historical election outcome.,
+province_Alberta,Is Alberta Riding,Geographic/Regional,Binary (0/1): Is this riding in Alberta? Strong Conservative support.,
+province_British Columbia,Is British Columbia Riding,Geographic/Regional,Binary (0/1): Is this riding in BC? West Coast progressive politics.,
+province_Manitoba,Is Manitoba Riding,Geographic/Regional,Binary (0/1): Is this riding in Manitoba? Competitive multi-party province.,
+province_New Brunswick,Is New Brunswick Riding,Geographic/Regional,"Binary (0/1): Is this riding in New Brunswick? Atlantic Canada, bilingual province.",
+province_Newfoundland and Labrador,Is Newfoundland & Labrador Riding,Geographic/Regional,"Binary (0/1): Is this riding in NL? Atlantic Canada, unique political history.",
+province_Northwest Territories,Is Northwest Territories Riding,Geographic/Regional,"Binary (0/1): Is this riding in NWT? Northern Canada, small population.",
+province_Nova Scotia,Is Nova Scotia Riding,Geographic/Regional,Binary (0/1): Is this riding in Nova Scotia? Atlantic Canada politics.,
+province_Nunavut,Is Nunavut Riding,Geographic/Regional,"Binary (0/1): Is this riding in Nunavut? Arctic territory, smallest parliament representation.",
+province_Ontario,Is Ontario Riding,Geographic/Regional,"Binary (0/1): Is this riding in Ontario? Canada's most populous province, political bellwether.",10.0
+province_Prince Edward Island,Is Prince Edward Island Riding,Geographic/Regional,"Binary (0/1): Is this riding in PEI? Atlantic Canada, smallest province.",
+province_Quebec,Is Quebec Riding,Geographic/Regional,"Binary (0/1): Is this riding in Quebec? Distinct political dynamics, Bloc Québécois stronghold.",9.0
+province_Saskatchewan,Is Saskatchewan Riding,Geographic/Regional,Binary (0/1): Is this riding in Saskatchewan? Conservative stronghold.,
+province_Yukon,Is Yukon Riding,Geographic/Regional,"Binary (0/1): Is this riding in Yukon? Northern Canada, territorial politics.",
+urban_pct,Urban Polling Station Percentage,Geographic/Regional,Proportion (0-1) of polling stations in the riding classified as urban. Captures rural/urban political divide.,
+vote_lag_1,Previous Election Vote Share,Historical Performance,Party's vote share (%) in this riding from the previous election. Strongest predictor of current swing.,1.0
+vote_lag_2,Two Elections Ago Vote Share,Historical Performance,Party's vote share (%) from 2 elections ago (~4 years). Shows medium-term momentum.,3.0
+vote_lag_3,Three Elections Ago Vote Share,Historical Performance,Party's vote share (%) from 3 elections ago (~6 years). Long-term trend indicator.,5.0
+party_group_Bloc,Is Bloc Québécois,Party Identity,Binary (0/1): Is this party Bloc Québécois? Strong regional presence in Quebec only.,
+party_group_Conservative,Is Conservative Party,Party Identity,Binary (0/1): Is this party the Conservative Party (or PC/Reform/Canadian Alliance)? Strong in Western Canada.,
+party_group_Green,Is Green Party,Party Identity,"Binary (0/1): Is this party the Green Party? Environmental focus, growing support.",
+party_group_Liberal,Is Liberal Party,Party Identity,Binary (0/1): Is this party the Liberal Party? Captures party-specific swing patterns.,2.0
+party_group_NDP,Is NDP,Party Identity,Binary (0/1): Is this party the NDP (New Democratic Party)? Regional stronghold in some provinces.,7.0
+party_group_Other,Is Other/Minor Party,Party Identity,"Binary (0/1): Is this party a minor/defunct party (not Liberal, Conservative, NDP, Bloc, or Green)?",
+total_votes,Total Votes in Riding,Riding Characteristics,Total number of votes cast in current election. Larger ridings may have different dynamics than smaller ones.,8.0

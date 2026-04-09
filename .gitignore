@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# Keep repository metadata and essential root files
+!.gitignore
+!README.md
+
+# Keep project source and data folders
+!Code/
+!Code/**
+!Data/
+!Data/**
