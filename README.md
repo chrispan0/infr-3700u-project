@@ -29,6 +29,7 @@ All other files in the project root are ignored by `.gitignore`.
 - `Rejected Ballots.csv`
 - `Results.csv`
 - `Ridings.csv`
+- https://www.kaggle.com/datasets/smid80/canadian-federal-election-results-timeseries
 
 ## Objective
 
@@ -39,8 +40,3 @@ Build and compare machine learning models to estimate election vote swing as a r
 1. Create and activate a Python virtual environment.
 2. Install dependencies used in the notebook (for example: pandas, numpy, scikit-learn, matplotlib, seaborn, jupyter).
 3. Open and run `Code/Party_Swing_Prediction_Models.ipynb`.
-
-## Notes
-
-- The notebook and dataset files can be large; this is expected for this project.
-- If publishing publicly, verify that all data files are allowed to be redistributed.
